@@ -1,0 +1,6 @@
+{
+  "name": "Ebrahim Travel & Tours",
+  "description": "Umrah and travel agency in Mirpurkhas, Pakistan, offering thoughtfully arranged Umrah packages, visa assistance, air ticketing, and travel support since 2016.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
